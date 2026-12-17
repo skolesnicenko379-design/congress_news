@@ -1,5 +1,9 @@
 {
   "version": 1,
-  "actions": [],
-  "tracked_bills": []
+  "actions": [
+    "63169b2d45b0a9b485387154df867c11e55e358dee49b9919be5317e1ff8a653"
+  ],
+  "tracked_bills": [
+    "119_S_2807"
+  ]
 }
