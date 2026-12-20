@@ -1,11 +1,17 @@
 {
   "version": 1,
   "actions": [
+    "9b6456f2f077297b5575f0cf7f0de6e8464de7d240dabe2b3fc6c6cb0a3ab036",
+    "3c0a5343dc6b5818c782324605ddd3a37959944a38a8f1671ff71f5e7abdcd2f",
     "abc5c7d1dca5a57c25ab471ad3a4421d2780d4cadde846def3fa49baa91abf2f",
+    "9e7285f86738672a868a30c6dae08babdc3ba1a5be272872eee295130a311793",
     "63169b2d45b0a9b485387154df867c11e55e358dee49b9919be5317e1ff8a653"
   ],
   "tracked_bills": [
+    "119_HJRES_224",
+    "119_HJRES_225",
     "119_HR_3187",
-    "119_S_2807"
+    "119_S_2807",
+    "119_S_4784"
   ]
 }
